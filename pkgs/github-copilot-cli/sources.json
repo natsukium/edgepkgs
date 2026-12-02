@@ -1,19 +1,19 @@
 {
-  "version": "1.0.117",
+  "version": "1.0.118",
   "x86_64-linux": {
     "name": "copilot-linux-x64",
-    "hash": "sha256-0SBS2MtCwO5DRftiXT1l38bhn2UnfipIJ+4Qcjrc6Ko="
+    "hash": "sha256-cdaCGnJvLtkRpfrs9fiybpooim0xqNbf6uQEF3w6M9c="
   },
   "aarch64-linux": {
     "name": "copilot-linux-arm64",
-    "hash": "sha256-JFkciaahVfJul70IHqIPVcEuikI+qtAThufEmoCZCEY="
+    "hash": "sha256-G2H1JJVfSKHdH33V1KUEg9JPIZBOOpXmDfOgvjGO62w="
   },
   "x86_64-darwin": {
     "name": "copilot-darwin-x64",
-    "hash": "sha256-/Dgn38dCKcYEXhLMovUX2wsasR0Fw6nH1RlaPDn6Z8g="
+    "hash": "sha256-2GFzAYQYmFGatsdQHPRpVqbmoAMXioLR0pGKk6FQRHo="
   },
   "aarch64-darwin": {
     "name": "copilot-darwin-arm64",
-    "hash": "sha256-CB6LSO8EbHodHB8xePoCYJmMKEj6cgtgCifySEDk+Lw="
+    "hash": "sha256-9zaKKiFCsXSl2cyLQAr/EkAyoDOZ/NGa4DeeyejDyp4="
   }
 }
